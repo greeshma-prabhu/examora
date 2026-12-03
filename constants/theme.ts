@@ -5,12 +5,17 @@
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+// Examora Brand Colors
+const PRIMARY_DARK_BLUE = '#1A2C5B';
+const ACCENT_BLUE = '#4F7FFF';
+const GOLD = '#F5A623';
+
+const tintColorLight = ACCENT_BLUE;
+const tintColorDark = ACCENT_BLUE;
 
 export const Colors = {
   light: {
-    text: '#11181C',
+    text: PRIMARY_DARK_BLUE,
     background: '#fff',
     tint: tintColorLight,
     icon: '#687076',
@@ -19,12 +24,18 @@ export const Colors = {
   },
   dark: {
     text: '#ECEDEE',
-    background: '#151718',
+    background: PRIMARY_DARK_BLUE,
     tint: tintColorDark,
-    icon: '#9BA1A6',
+    icon: ACCENT_BLUE,
     tabIconDefault: '#9BA1A6',
     tabIconSelected: tintColorDark,
   },
+};
+
+export const BrandColors = {
+  primaryDarkBlue: PRIMARY_DARK_BLUE,
+  accentBlue: ACCENT_BLUE,
+  gold: GOLD,
 };
 
 export const Fonts = Platform.select({
